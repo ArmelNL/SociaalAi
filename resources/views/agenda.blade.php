@@ -61,9 +61,6 @@
                     <p class="text-gray-700 pb-3 "><strong> Wat:</strong> Samen met bewoners uit de omgeving van de Hillevliet, onderzoeken studenten wat AI betekent voor de wijk. Ze vertalen dit gezamenlijk (co-creatie) naar een creatief eindresultaat, zoals een muurschildering, publicatie of interviewreeks.  </p>
                 </div>
             </div>
-                <a href="/programa" class="inline-block bg-[#00811F] text-white font-medium px-6 py-2 hover:bg-green-700 transition">
-                    Meer info
-                </a>
             </div>
 
         <div class="flex-1">
@@ -100,7 +97,7 @@
                         <br><strong>Voor meer informatie zie: www.futuresocietylab.com/updates </strong> </p>
                 </div>
             </div>
-                <a href="/www.futuresocietylab.com/updates" class="inline-block bg-[#00811F] text-white font-medium px-6 py-2 hover:bg-green-700 transition">
+                <a href="//www.futuresocietylab.com/updates" class="inline-block bg-[#00811F] text-white font-medium px-6 py-2 hover:bg-green-700 transition">
                     Meer info
                 </a>
             </div>

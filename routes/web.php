@@ -20,12 +20,12 @@ Route::get('/contact', function () {
 });
 
 
-Route::get('/verantwoord_ai', function () {
+Route::get('/verantwoord-ai', function () {
     return view('verantwoord_ai');
 });
 
 
-Route::get('/initiatief', function () {
+Route::get('/wie-zijn-we', function () {
     return view('initiatief');
 });
 
